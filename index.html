@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online 8 Ball Pool</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <h1>🎱 Online 8 Ball Pool</h1>
+    <div id="turnText">Connecting...</div>
+  </div>
+
+  <canvas id="game" width="900" height="500"></canvas>
+
+  <!-- Socket.IO client (Render server se load hoga) -->
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
