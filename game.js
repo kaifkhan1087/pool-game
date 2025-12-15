@@ -1,5 +1,5 @@
 // 🔴 CHANGE THIS AFTER RENDER DEPLOY
-const socket = io("https://YOUR_RENDER_SERVER_URL");
+const socket = io("https://pool-game-server.onrender.com");
 
 const canvas = document.getElementById("game");
 const ctx = canvas.getContext("2d");
@@ -164,3 +164,4 @@ function update() {
 }
 
 update();
+
